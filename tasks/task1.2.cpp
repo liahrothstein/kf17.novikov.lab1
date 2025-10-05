@@ -1,4 +1,5 @@
 #include <iostream>
+#include <math.h>
 
 int main() {
     float a, b;
@@ -14,7 +15,7 @@ int main() {
     
     if ((a > 0) && (b > 0)) {
         area = a * b; /*Вычисление*/
-        perim = 2 * (a + b);
+        perim = 2 * (a + b) * tan(1.0);
         
         printf("\nПлощадь равна: %.2f Периметр: %.2f\n", area, perim); /*Вывод данных*/
     } else {

@@ -1,0 +1,5 @@
+#include <math.h>
+
+float calculateVolume(float R, float r, float height) {
+    return (((M_PI * height) * (pow(r, 2) + pow(R, 2) + (r * R))) / 3);
+}
